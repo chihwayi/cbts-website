@@ -1,156 +1,198 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="no-js">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Courses — CBTS Harare | Business, Technical & Hospitality</title>
-<meta name="description" content="Full CBTS course catalogue: LCCI accounting, ICM HR, CIS purchasing, City and Guilds IT, Skills to Serve culinary. Day, Evening, Weekend and Online.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses | CBTS Harare</title>
+<meta name="description" content="Browse accredited business, technical and hospitality courses at CBTS Harare. Filter by school and study mode.">
+<meta name="theme-color" content="#17362a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-
-<div class="topbar">
-  <div class="wrap">
-    <span>7th Floor LAPF Centre, Jason Moyo Ave &amp; Chinhoyi St, Harare</span>
-    <span><a href="tel:+263772784656">+263 77 278 4656</a> &nbsp;·&nbsp; <a href="tel:+263719784656">0719 784 656</a></span>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="utility">
+  <div class="container">
+    <span class="utility__left">7th Floor LAPF Centre, Jason Moyo Ave &amp; Chinhoyi St, Harare</span>
+    <span class="utility__right"><a href="tel:+263772784656">+263 77 278 4656</a><a href="tel:0719784656">0719 784 656</a></span>
   </div>
 </div>
-
-<header class="site-head">
-  <div class="wrap">
+<header class="site-header">
+  <div class="container">
     <a class="brand" href="index.html" aria-label="CBTS home">
-      <span class="brand-mark">CB</span>
-      <span><span class="brand-name">Centre For Business<br>And Technical Studies</span><br><span class="brand-sub">Harare · Est. for workers &amp; school leavers</span></span>
+      <span class="brand__mark">CB</span>
+      <span class="brand__text">
+        <span class="brand__name">Centre For Business<br>And Technical Studies</span>
+        <span class="brand__tag">Harare &middot; For workers &amp; school leavers</span>
+      </span>
     </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="mainnav">Menu</button>
-    <nav class="main" id="mainnav" aria-label="Main navigation">
+    <nav class="nav" id="site-nav" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="courses.html" aria-current="page">Courses</a>
       <a href="admissions.html">Admissions</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="btn btn-solid head-cta" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%20would%20like%20to%20enquire%20about%20courses." target="_blank" rel="noopener">Enquire</a>
+    <div class="header-cta">
+      <a class="btn btn--primary btn--sm" href="contact.html#enquire">Enquire</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span></button>
+    </div>
   </div>
 </header>
-
 <main id="main">
-
-  <section class="block" aria-labelledby="courses-h">
-    <div class="wrap">
-      <p class="section-no">Prospectus — 2026 intakes</p>
-      <h1 id="courses-h">Every course, one page.</h1>
-      <p class="lede">Three schools, one building in the city centre. All programmes run across Day, Evening, Weekend and Online modes unless noted — pick a course, then pick the timetable that fits your life.</p>
-      <div class="btn-row">
-        <a class="btn btn-solid" href="admissions.html">How to enrol</a>
-        <a class="btn btn-ghost" href="admissions.html#fees">Ask about fees</a>
+<section class="page-hero">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">Home</a> / Courses</p>
+    <h1>Find the course that fits your career</h1>
+    <p>Accredited programmes across business, technical and hospitality &mdash; each available in the study modes shown.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div data-filter-group>
+      <div class="filters" role="group" aria-label="Filter by school">
+        <button class="chip" data-type="category" data-filter="all" aria-pressed="true">All schools</button>
+        <button class="chip" data-type="category" data-filter="business" aria-pressed="false">Business</button>
+        <button class="chip" data-type="category" data-filter="technical" aria-pressed="false">Technical</button>
+        <button class="chip" data-type="category" data-filter="hospitality" aria-pressed="false">Hospitality</button>
+      </div>
+      <div class="filters" role="group" aria-label="Filter by study mode">
+        <button class="chip" data-type="mode" data-filter="all" aria-pressed="true">Any mode</button>
+        <button class="chip" data-type="mode" data-filter="day" aria-pressed="false">Day</button>
+        <button class="chip" data-type="mode" data-filter="evening" aria-pressed="false">Evening</button>
+        <button class="chip" data-type="mode" data-filter="weekend" aria-pressed="false">Weekend</button>
+        <button class="chip" data-type="mode" data-filter="online" aria-pressed="false">Online</button>
       </div>
     </div>
-  </section>
-
-  <section class="block sage rule-top" aria-labelledby="bus-h">
-    <div class="wrap">
-      <p class="section-no">School of Business</p>
-      <h2 id="bus-h">Business &amp; management</h2>
-      <table class="pros">
-        <caption>Business programmes and examining bodies</caption>
-        <thead><tr><th scope="col">Programme</th><th scope="col">Duration</th><th scope="col">Modes</th><th scope="col">Award</th></tr></thead>
-        <tbody>
-          <tr><td>Accounting &amp; Finance (LCCI)</td><td>6–12 months</td><td><span class="badge">Day</span><span class="badge">Evening</span><span class="badge">Weekend</span><span class="badge">Online</span></td><td><span class="badge gold">LCCI</span></td></tr>
-          <tr><td>Human Resource Management (ICM UK)</td><td>9–12 months</td><td><span class="badge">Evening</span><span class="badge">Weekend</span><span class="badge">Online</span></td><td><span class="badge gold">ICM UK</span></td></tr>
-          <tr><td>Business Management &amp; Administration</td><td>9–12 months</td><td><span class="badge">Day</span><span class="badge">Evening</span><span class="badge">Weekend</span></td><td><span class="badge gold">ICM UK</span></td></tr>
-          <tr><td>Purchasing &amp; Supply Management (CIS)</td><td>9–12 months</td><td><span class="badge">Evening</span><span class="badge">Weekend</span><span class="badge">Online</span></td><td><span class="badge gold">CIS</span></td></tr>
-          <tr><td>Marketing &amp; Sales Management</td><td>6–9 months</td><td><span class="badge">Evening</span><span class="badge">Weekend</span></td><td><span class="badge gold">ICM UK</span></td></tr>
-          <tr><td>Secretarial &amp; Office Administration</td><td>6 months</td><td><span class="badge">Day</span><span class="badge">Weekend</span></td><td><span class="badge green">CBTS certificate</span></td></tr>
-        </tbody>
-      </table>
+    <p id="course-count" aria-live="polite" style="color:var(--muted);font-weight:600"></p>
+    <div class="grid grid--3">
+<article class="card course" data-filter-item data-category="business" data-modes="day evening weekend online">
+  <div class="course__top"><span class="tag tag--clay">Business</span><span class="tag tag--gold">Pearson LCCI</span></div>
+  <h3>Accounting &amp; Business (LCCI)</h3><p style="margin-top:.6rem">International business and accounting qualifications.</p>
+  <div class="course__meta"><span><b>Duration</b> 6–12 months</span></div>
+  <div class="tags" style="margin-bottom:1.5rem"><span class="tag">Day</span><span class="tag">Evening</span><span class="tag">Weekend</span><span class="tag">Online</span></div>
+  <div class="btn-row"><a class="btn btn--dark btn--sm" href="contact.html?course=Accounting%20%26%20Business#enquire">Enquire</a>
+  <a class="btn btn--ghost btn--sm" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%27m%20interested%20in%20Accounting%20%26%20Business" target="_blank" rel="noopener">WhatsApp</a></div>
+</article><article class="card course" data-filter-item data-category="business" data-modes="evening weekend online">
+  <div class="course__top"><span class="tag tag--clay">Business</span><span class="tag tag--gold">ICM UK</span></div>
+  <h3>Human Resource Management (ICM UK)</h3><p style="margin-top:.6rem">Management, HR and business diplomas.</p>
+  <div class="course__meta"><span><b>Duration</b> 9–12 months</span></div>
+  <div class="tags" style="margin-bottom:1.5rem"><span class="tag">Evening</span><span class="tag">Weekend</span><span class="tag">Online</span></div>
+  <div class="btn-row"><a class="btn btn--dark btn--sm" href="contact.html?course=Human%20Resource%20Management#enquire">Enquire</a>
+  <a class="btn btn--ghost btn--sm" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%27m%20interested%20in%20Human%20Resource%20Management" target="_blank" rel="noopener">WhatsApp</a></div>
+</article><article class="card course" data-filter-item data-category="business" data-modes="evening weekend online">
+  <div class="course__top"><span class="tag tag--clay">Business</span><span class="tag tag--gold">CIS</span></div>
+  <h3>Purchasing &amp; Supply (CIS)</h3><p style="margin-top:.6rem">Chartered secretarial and supply qualifications.</p>
+  <div class="course__meta"><span><b>Duration</b> 9–12 months</span></div>
+  <div class="tags" style="margin-bottom:1.5rem"><span class="tag">Evening</span><span class="tag">Weekend</span><span class="tag">Online</span></div>
+  <div class="btn-row"><a class="btn btn--dark btn--sm" href="contact.html?course=Purchasing%20%26%20Supply#enquire">Enquire</a>
+  <a class="btn btn--ghost btn--sm" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%27m%20interested%20in%20Purchasing%20%26%20Supply" target="_blank" rel="noopener">WhatsApp</a></div>
+</article><article class="card course" data-filter-item data-category="business" data-modes="evening weekend">
+  <div class="course__top"><span class="tag tag--clay">Business</span><span class="tag tag--gold">SAAA</span></div>
+  <h3>Accounting Technician (SAAA)</h3><p style="margin-top:.6rem">Accounting technician recognition.</p>
+  <div class="course__meta"><span><b>Duration</b> Ask us</span></div>
+  <div class="tags" style="margin-bottom:1.5rem"><span class="tag">Evening</span><span class="tag">Weekend</span></div>
+  <div class="btn-row"><a class="btn btn--dark btn--sm" href="contact.html?course=Accounting%20Technician#enquire">Enquire</a>
+  <a class="btn btn--ghost btn--sm" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%27m%20interested%20in%20Accounting%20Technician" target="_blank" rel="noopener">WhatsApp</a></div>
+</article><article class="card course" data-filter-item data-category="business" data-modes="evening weekend online">
+  <div class="course__top"><span class="tag tag--clay">Business</span><span class="tag tag--gold">IAC Zimbabwe</span></div>
+  <h3>Local Accounting Pathway (IAC)</h3><p style="margin-top:.6rem">Local accounting professional pathway.</p>
+  <div class="course__meta"><span><b>Duration</b> Ask us</span></div>
+  <div class="tags" style="margin-bottom:1.5rem"><span class="tag">Evening</span><span class="tag">Weekend</span><span class="tag">Online</span></div>
+  <div class="btn-row"><a class="btn btn--dark btn--sm" href="contact.html?course=Local%20Accounting%20Pathway#enquire">Enquire</a>
+  <a class="btn btn--ghost btn--sm" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%27m%20interested%20in%20Local%20Accounting%20Pathway" target="_blank" rel="noopener">WhatsApp</a></div>
+</article><article class="card course" data-filter-item data-category="technical" data-modes="day evening online">
+  <div class="course__top"><span class="tag tag--clay">Technical</span><span class="tag tag--gold">City and Guilds</span></div>
+  <h3>Information Technology (City and Guilds)</h3><p style="margin-top:.6rem">Technical, IT and skills certification.</p>
+  <div class="course__meta"><span><b>Duration</b> 6–12 months</span></div>
+  <div class="tags" style="margin-bottom:1.5rem"><span class="tag">Day</span><span class="tag">Evening</span><span class="tag">Online</span></div>
+  <div class="btn-row"><a class="btn btn--dark btn--sm" href="contact.html?course=Information%20Technology#enquire">Enquire</a>
+  <a class="btn btn--ghost btn--sm" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%27m%20interested%20in%20Information%20Technology" target="_blank" rel="noopener">WhatsApp</a></div>
+</article><article class="card course" id="skills-to-serve" data-filter-item data-category="hospitality" data-modes="day weekend">
+  <div class="course__top"><span class="tag tag--clay">Hospitality</span><span class="tag tag--dark">CBTS + Industry</span></div>
+  <h3>Skills to Serve — Culinary &amp; Hospitality</h3><p style="margin-top:.6rem">Cookery, bakery, front-of-house, housekeeping and lodge service with employer attachment.</p>
+  <div class="course__meta"><span><b>Duration</b> 3–6 months</span></div>
+  <div class="tags" style="margin-bottom:1.5rem"><span class="tag">Day</span><span class="tag">Weekend</span></div>
+  <div class="btn-row"><a class="btn btn--dark btn--sm" href="contact.html?course=Skills%20to%20Serve%20—%20Culinary%20%26%20Hospitality#enquire">Enquire</a>
+  <a class="btn btn--ghost btn--sm" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%27m%20interested%20in%20Skills%20to%20Serve%20—%20Culinary%20%26%20Hospitality" target="_blank" rel="noopener">WhatsApp</a></div>
+</article>
     </div>
-  </section>
+    <p id="course-empty" hidden class="card center" style="margin-top:1.5rem">No programme matches both filters yet. <a href="https://wa.me/263772784656">Ask us on WhatsApp</a> &mdash; we may be able to arrange it.</p>
+    <p class="form-note" style="margin-top:2rem">Durations marked &ldquo;Ask us&rdquo; are confirmed on enquiry. Full syllabus and fees are shared on request.</p>
+  </div>
+</section>
 
-  <section class="block rule-top" aria-labelledby="tech-h">
-    <div class="wrap">
-      <p class="section-no">School of Technology</p>
-      <h2 id="tech-h">Technical &amp; IT</h2>
-      <table class="pros">
-        <caption>Technical and IT programmes</caption>
-        <thead><tr><th scope="col">Programme</th><th scope="col">Duration</th><th scope="col">Modes</th><th scope="col">Award</th></tr></thead>
-        <tbody>
-          <tr><td>Information Technology (City and Guilds)</td><td>6–12 months</td><td><span class="badge">Day</span><span class="badge">Evening</span><span class="badge">Online</span></td><td><span class="badge gold">City and Guilds</span></td></tr>
-          <tr><td>Computer Operations &amp; Packages</td><td>3 months</td><td><span class="badge">Day</span><span class="badge">Evening</span><span class="badge">Weekend</span></td><td><span class="badge green">CBTS certificate</span></td></tr>
-          <tr><td>Electrical &amp; Electronic Principles</td><td>6–12 months</td><td><span class="badge">Day</span><span class="badge">Weekend</span></td><td><span class="badge gold">City and Guilds</span></td></tr>
-        </tbody>
-      </table>
+<section class="section section--soft" id="modes">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Timetables</span><h2>Four ways to study</h2>
+      <p>Every mode leads to the same accredited qualification &mdash; only the timetable changes.</p></div>
+    <div class="tabs reveal" data-tabs>
+      <div class="tabs__list" role="tablist" aria-label="Study modes"><button class="tabs__tab" role="tab" id="tab-day" data-mode="day" aria-controls="panel-day" aria-selected="true">Day<small>Mon–Fri</small></button><button class="tabs__tab" role="tab" id="tab-evening" data-mode="evening" aria-controls="panel-evening" aria-selected="false">Evening<small>Mon / Wed / Fri</small></button><button class="tabs__tab" role="tab" id="tab-weekend" data-mode="weekend" aria-controls="panel-weekend" aria-selected="false">Weekend<small>Saturday</small></button><button class="tabs__tab" role="tab" id="tab-online" data-mode="online" aria-controls="panel-online" aria-selected="false">Online<small>Anywhere</small></button></div>
+      <div class="tabs__panel is-active" role="tabpanel" id="panel-day" aria-labelledby="tab-day">
+  <div class="tabs__body"><h3>Day — for school leavers</h3><p>Full-time classes in the city centre, Monday to Friday. Finish fast, with library access and daytime lecturer support.</p><dl class="spec"><div><dt>Mon–Fri</dt><dd>08:00–16:00, lecture blocks with supervised study</dd></div><div><dt>Ideal for</dt><dd>O/A-level leavers starting a career</dd></div></dl>
+  <a class="btn btn--dark" href="contact.html?mode=day#enquire">Ask about Day intake</a></div>
+  <div class="photo"><img src="images/campus.svg" alt="Day class session at CBTS" loading="lazy"></div>
+</div>
+<div class="tabs__panel" role="tabpanel" id="panel-evening" aria-labelledby="tab-evening">
+  <div class="tabs__body"><h3>Evening — for the employed</h3><p>Keep your job. Classes run after working hours in the same building, two to three evenings a week.</p><dl class="spec"><div><dt>Mon / Wed / Fri</dt><dd>17:30–20:30, lecturer-led + notes pack</dd></div><div><dt>Ideal for</dt><dd>Working adults upgrading qualifications</dd></div></dl>
+  <a class="btn btn--dark" href="contact.html?mode=evening#enquire">Ask about Evening intake</a></div>
+  <div class="photo"><img src="images/evening.svg" alt="Evening class session at CBTS" loading="lazy"></div>
+</div>
+<div class="tabs__panel" role="tabpanel" id="panel-weekend" aria-labelledby="tab-weekend">
+  <div class="tabs__body"><h3>Weekend — for busy schedules</h3><p>One intensive Saturday session per week, with take-home assignments. Popular with parents and shift workers.</p><dl class="spec"><div><dt>Saturday</dt><dd>08:00–15:00, intensive + practicals</dd></div><div><dt>Ideal for</dt><dd>Parents, shift workers, the self-employed</dd></div></dl>
+  <a class="btn btn--dark" href="contact.html?mode=weekend#enquire">Ask about Weekend intake</a></div>
+  <div class="photo"><img src="images/campus.svg" alt="Weekend class session at CBTS" loading="lazy"></div>
+</div>
+<div class="tabs__panel" role="tabpanel" id="panel-online" aria-labelledby="tab-online">
+  <div class="tabs__body"><h3>Online &amp; distance — study anywhere</h3><p>Live virtual sessions plus printed distance packs. Block-release options for employer groups outside Harare.</p><dl class="spec"><div><dt>Weekly</dt><dd>2 live sessions + recorded notes, WhatsApp tutor support</dd></div><div><dt>Ideal for</dt><dd>Learners outside Harare, employer cohorts</dd></div></dl>
+  <a class="btn btn--dark" href="contact.html?mode=online#enquire">Ask about Online intake</a></div>
+  <div class="photo"><img src="images/campus.svg" alt="Online class session at CBTS" loading="lazy"></div>
+</div>
     </div>
-  </section>
-
-  <section class="block sage rule-top" id="hospitality" aria-labelledby="hosp-h">
-    <div class="wrap">
-      <p class="section-no">School of Hospitality — flagship</p>
-      <h2 id="hosp-h">Skills to Serve: culinary &amp; hospitality</h2>
-      <p class="lede">Our signature hands-on course. Real kitchen hours, real covers served, and a portfolio of dishes plus the service skills hotels, lodges and caterers hire for.</p>
-      <div class="spot-grid">
-        <figure><img src="assets/culinary.svg" alt="Culinary trainees in the CBTS training kitchen — photo coming soon"></figure>
-        <div class="spot-body">
-          <span class="flag">Flagship course · 3–6 months · Day / Weekend</span>
-          <h3>What you will master</h3>
-          <ul class="dish-list">
-            <li>Professional cookery foundations &amp; kitchen safety</li>
-            <li>Bakery, pastry and local cuisine modules</li>
-            <li>Menu planning, costing and portion control</li>
-            <li>Front-of-house, housekeeping and lodge service</li>
-            <li>Attachment support with hospitality employers</li>
-          </ul>
-          <div class="btn-row">
-            <a class="btn btn-solid" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20tell%20me%20about%20Skills%20to%20Serve." target="_blank" rel="noopener">Ask about Skills to Serve</a>
-          </div>
-        </div>
-      </div>
+  </div>
+</section>
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div><h2>Not sure which course fits?</h2><p>Tell us where you work or what you finished at school, and we will point you to the right programme and study mode.</p></div>
+      <div class="btn-row"><a class="btn btn--wa" href="https://wa.me/263772784656" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 14.96l-.3-.18-3.1.82.83-3.02-.2-.32A8.1 8.1 0 0 1 12.04 3.8zm-3.1 3.9c-.2 0-.52.07-.8.37s-1.04 1.02-1.04 2.5 1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.1 4.48 2.5 1.06 3 .85 3.54.8.54-.05 1.74-.7 1.98-1.4.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35s-1.74-.86-2.02-.96c-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.8-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.48-.5-.67-.5z"/></svg>WhatsApp us</a>
+      <a class="btn btn--ghost-light" href="contact.html#enquire">Send an enquiry</a></div>
     </div>
-  </section>
-
-  <section class="block ink-band" aria-labelledby="cta-h">
-    <div class="wrap">
-      <p class="section-no" style="color:var(--gold)">Next step</p>
-      <h2 id="cta-h">Not sure which course fits?</h2>
-      <p class="lede" style="color:#D3DED5">Tell us what you studied, what you do now, and where you want to be. We reply on WhatsApp with the right course, mode and fee — usually the same day.</p>
-      <div class="btn-row">
-        <a class="btn btn-light" href="admissions.html">Admissions &amp; fees</a>
-        <a class="btn btn-solid" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20help%20me%20choose%20a%20course." target="_blank" rel="noopener">WhatsApp us</a>
-      </div>
-    </div>
-  </section>
-
+  </div>
+</section>
 </main>
-
-<footer class="site">
-  <div class="wrap">
-    <div class="foot-grid">
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
       <div>
-        <h4>CBTS</h4>
-        <p class="small">Centre For Business And Technical Studies.<br>7th Floor LAPF Centre, Jason Moyo Ave &amp; Chinhoyi St, Harare.</p>
-        <p class="small">Tel/WhatsApp: <a href="tel:+263772784656">+263 77 278 4656</a><br>Alt: <a href="tel:+263719784656">0719 784 656</a></p>
+        <a class="brand" href="index.html"><span class="brand__mark">CB</span>
+          <span class="brand__text"><span class="brand__name">Centre For Business<br>And Technical Studies</span></span></a>
+        <address>7th Floor LAPF Centre,<br>Jason Moyo Ave &amp; Chinhoyi St, Harare<br>
+        Tel/WhatsApp: <a href="https://wa.me/263772784656">+263 77 278 4656</a><br>Alt: <a href="tel:0719784656">0719 784 656</a></address>
       </div>
-      <div><h4>Study</h4><ul><li><a href="courses.html">All courses</a></li><li><a href="courses.html#hospitality">Skills to Serve</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="admissions.html#fees">Fees enquiry</a></li></ul></div>
-      <div><h4>College</h4><ul><li><a href="about.html">About CBTS</a></li><li><a href="contact.html">Contact &amp; visit</a></li><li><a href="index.html#faq-h">FAQs</a></li></ul></div>
-      <div><h4>Modes</h4><ul><li>Day / Evening</li><li>Weekend / Online</li><li>Block release</li><li>Distance</li></ul></div>
+      <div><h4>Study</h4><ul>
+        <li><a href="courses.html">All courses</a></li>
+        <li><a href="courses.html#skills-to-serve">Skills to Serve</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="admissions.html#fees">Fees enquiry</a></li></ul></div>
+      <div><h4>College</h4><ul>
+        <li><a href="about.html">About CBTS</a></li>
+        <li><a href="contact.html">Contact &amp; visit</a></li>
+        <li><a href="admissions.html#faq">FAQs</a></li>
+        <li><a href="https://www.facebook.com/search/top?q=centre%20for%20business%20and%20technical%20studies" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+      <div><h4>Modes</h4><ul>
+        <li><a href="courses.html#day">Day</a></li>
+        <li><a href="courses.html#evening">Evening</a></li>
+        <li><a href="courses.html#weekend">Weekend</a></li>
+        <li><a href="courses.html#online">Online &amp; distance</a></li></ul></div>
     </div>
-    <div class="foot-base"><span>© <span id="year">2026</span> CBTS Harare. All rights reserved.</span><span>2K community · 100% recommended</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 Centre For Business And Technical Studies. All rights reserved.</span>
+      <span>Concept website &middot; content to be confirmed with the college</span></div>
   </div>
 </footer>
-
-<a class="wa-float" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="Chat to CBTS on WhatsApp">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.2.5.1.7-.1l.8-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3 0 .2 0 .7-.4 1.4z"/></svg>
-  WhatsApp us
-</a>
-<nav class="mobile-bar" aria-label="Quick contact">
-  <a href="tel:+263772784656">Call CBTS</a>
-  <a class="wa" href="https://wa.me/263772784656?text=Hello%20CBTS%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener">WhatsApp</a>
-</nav>
-
-<script src="assets/js/main.js" defer></script>
+<a class="wa-float" href="https://wa.me/263772784656" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 14.96l-.3-.18-3.1.82.83-3.02-.2-.32A8.1 8.1 0 0 1 12.04 3.8zm-3.1 3.9c-.2 0-.52.07-.8.37s-1.04 1.02-1.04 2.5 1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.1 4.48 2.5 1.06 3 .85 3.54.8.54-.05 1.74-.7 1.98-1.4.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35s-1.74-.86-2.02-.96c-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.8-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.48-.5-.67-.5z"/></svg><span>WhatsApp us</span></a>
+<script src="js/main.js" defer></script>
 </body>
 </html>
