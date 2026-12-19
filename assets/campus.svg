@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" role="img" aria-label="Campus noticeboard placeholder">
+  <rect width="1200" height="800" fill="#EEF2EC"/>
+  <rect x="60" y="60" width="1080" height="680" fill="none" stroke="#12211B" stroke-width="4"/>
+  <rect x="330" y="180" width="540" height="360" fill="#FFFFFF" stroke="#12211B" stroke-width="5"/>
+  <rect x="370" y="230" width="460" height="26" fill="#0E3B2E"/>
+  <rect x="370" y="278" width="300" height="18" fill="#2A3A32"/>
+  <rect x="370" y="310" width="380" height="18" fill="#2A3A32"/>
+  <rect x="370" y="342" width="220" height="18" fill="#C05621"/>
+  <rect x="370" y="390" width="460" height="90" fill="#EEF2EC" stroke="#12211B" stroke-width="3"/>
+  <text x="600" y="620" text-anchor="middle" font-family="Georgia,serif" font-size="52" fill="#12211B">LAPF Centre, 7th Floor</text>
+  <text x="600" y="668" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#C05621">CAMPUS PHOTO COMING SOON</text>
+</svg>

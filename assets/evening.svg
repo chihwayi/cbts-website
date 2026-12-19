@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" role="img" aria-label="Evening adult learners placeholder">
+  <rect width="1200" height="800" fill="#12211B"/>
+  <rect x="60" y="60" width="1080" height="680" fill="none" stroke="#B98A1F" stroke-width="4"/>
+  <rect x="380" y="230" width="440" height="240" fill="none" stroke="#EEF2EC" stroke-width="6"/>
+  <rect x="420" y="270" width="360" height="18" fill="#EEF2EC"/>
+  <rect x="420" y="304" width="260" height="18" fill="#EEF2EC"/>
+  <rect x="420" y="338" width="300" height="18" fill="#C05621"/>
+  <text x="600" y="580" text-anchor="middle" font-family="Georgia,serif" font-size="52" fill="#FFFFFF">Evening &amp; Weekend</text>
+  <text x="600" y="630" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#B98A1F">PHOTO COMING SOON</text>
+</svg>
